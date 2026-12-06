@@ -11,7 +11,7 @@ export const ExperienceSection: React.FC = () => {
   return (
     <section
       id="experience"
-      className="border-b border-slate-200/80 py-16 sm:py-20 dark:border-slate-800/80 print:hidden"
+      className="scroll-mt-20 border-b border-slate-200/80 py-16 sm:py-20 dark:border-slate-800/80 print:hidden"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mb-10 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
@@ -32,7 +32,7 @@ export const ExperienceSection: React.FC = () => {
 
         <div className="grid gap-8 lg:grid-cols-12">
           {/* Timeline Selector List */}
-          <div className="relative space-y-3 lg:col-span-5">
+          <div className="relative min-w-0 space-y-3 lg:col-span-5">
             <div
               aria-hidden="true"
               className="absolute top-6 bottom-6 left-6 hidden w-px bg-slate-200 sm:block dark:bg-slate-800"
@@ -98,7 +98,7 @@ export const ExperienceSection: React.FC = () => {
           </div>
 
           {/* Selected Experience Details Panel */}
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <div className="h-full rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm sm:p-8 dark:border-slate-800 dark:bg-[#0d1628]/90">
               <div className="flex flex-wrap items-start justify-between gap-4 border-b border-slate-200 pb-5 dark:border-slate-800">
                 <div>

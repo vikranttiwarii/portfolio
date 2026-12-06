@@ -32,7 +32,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onDownloadResume }) => {
           <div className="leading-tight">
             <span className="block text-sm font-bold tracking-tight">{PROFILE.name}</span>
             <span className="block font-mono text-[11px] text-slate-500 dark:text-slate-400">
-              Full Stack · AI Engineer
+              Full Stack Developer
             </span>
           </div>
         </a>

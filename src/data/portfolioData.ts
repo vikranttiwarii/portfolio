@@ -7,10 +7,10 @@ import type {
 
 export const PROFILE = {
   name: 'Vikrant Tiwari',
-  title: 'Full Stack Developer & AI Engineer',
+  title: 'Full Stack Developer',
   experienceBadge: '4 Years Experience',
   availabilityBadge: 'Serving Notice Period | LWD: 31 Dec 2026 | Available to Join: 1 Jan 2027',
-  location: 'New Delhi, India',
+  location: 'Noida, Uttar Pradesh, India',
   email: 'vikranttiwari3536@gmail.com',
   phone: '+91-8957118758',
   githubUrl: 'https://github.com/vikranttiwarii',
@@ -22,7 +22,7 @@ export const PROFILE = {
   summary:
     'Full Stack Developer with 4 years of hands-on experience delivering end-to-end systems across Pharmacovigilance, Enterprise HRMS, and E-commerce domains. Specialized in TypeScript, React, Angular, Node.js/NestJS, AWS cloud infrastructure, Kafka/Redis event-driven architectures, and Generative & Agentic AI (OpenAI, LangChain, RAG pipelines).',
   coreMetrics: [
-    { label: 'Experience', value: '4+ Years' },
+    { label: 'Experience', value: '4 Years' },
     { label: 'Domains Delivered', value: 'Pharma · HRMS · E-Com' },
     { label: 'Core Stack', value: 'TS · React · NestJS · AWS' },
     { label: 'Joining Availability', value: '1 Jan 2027' },

@@ -50,7 +50,7 @@ export const SkillsSection: React.FC = () => {
   return (
     <section
       id="skills"
-      className="border-b border-slate-200/80 py-16 sm:py-20 dark:border-slate-800/80 print:hidden"
+      className="scroll-mt-20 border-b border-slate-200/80 py-16 sm:py-20 dark:border-slate-800/80 print:hidden"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mb-10 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">

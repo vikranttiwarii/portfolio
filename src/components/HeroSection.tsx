@@ -21,7 +21,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onDownloadResume }) =>
   return (
     <section
       id="top"
-      className="relative overflow-hidden border-b border-slate-200/80 bg-tech-grid dark:border-slate-800/80 print:hidden"
+      className="relative scroll-mt-20 overflow-x-clip border-b border-slate-200/80 bg-tech-grid dark:border-slate-800/80 print:hidden"
     >
       {/* Ambient radial highlights */}
       <div
@@ -29,12 +29,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onDownloadResume }) =>
         className="pointer-events-none absolute -top-24 left-1/2 h-96 w-[44rem] -translate-x-1/2 rounded-full bg-gradient-to-tr from-blue-500/15 via-cyan-400/10 to-emerald-500/15 blur-3xl"
       />
 
-      <div className="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-        <div className="grid items-center gap-12 lg:grid-cols-12">
+      <div className="relative mx-auto max-w-6xl px-4 pt-8 pb-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column */}
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             {/* Availability Badge */}
-            <div className="mb-6 inline-flex flex-wrap items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-semibold text-emerald-700 dark:border-emerald-400/30 dark:bg-emerald-500/15 dark:text-emerald-300">
+            <div className="mb-5 inline-flex max-w-full flex-wrap items-center gap-2 rounded-2xl border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-semibold text-emerald-700 sm:mb-6 sm:rounded-full dark:border-emerald-400/30 dark:bg-emerald-500/15 dark:text-emerald-300">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
@@ -126,8 +126,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onDownloadResume }) =>
           </div>
 
           {/* Right Column: Engineering Profile Spec Card */}
-          <div className="lg:col-span-5">
-            <div className="rounded-2xl border border-slate-200/90 bg-white/90 p-5 shadow-xl shadow-slate-900/5 backdrop-blur-sm dark:border-slate-800 dark:bg-[#0d1628]/90 dark:shadow-black/40">
+          <div className="min-w-0 lg:col-span-5">
+            <div className="overflow-hidden rounded-2xl border border-slate-200/90 bg-white/90 p-4 shadow-xl shadow-slate-900/5 backdrop-blur-sm sm:p-5 dark:border-slate-800 dark:bg-[#0d1628]/90 dark:shadow-black/40">
               <div className="flex items-center justify-between border-b border-slate-200 pb-3.5 dark:border-slate-800">
                 <div className="flex items-center gap-2">
                   <span className="h-2.5 w-2.5 rounded-full bg-rose-500/80" />
@@ -143,17 +143,17 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onDownloadResume }) =>
                 </span>
               </div>
 
-              <pre className="mt-4 overflow-x-auto font-mono text-xs leading-6 text-slate-700 dark:text-slate-300">
+              <pre className="mt-4 max-w-full overflow-x-auto font-mono text-[11px] leading-6 whitespace-pre-wrap break-words text-slate-700 sm:text-xs sm:whitespace-pre dark:text-slate-300">
                 <code>
                   <span className="text-blue-600 dark:text-blue-400">const</span>{' '}
                   <span className="text-emerald-600 dark:text-emerald-400">vikrant</span> = {'{\n'}
                   {'  '}role:{' '}
                   <span className="text-amber-600 dark:text-amber-300">
-                    "Full Stack Developer &amp; AI Engineer"
+                    "Full Stack Developer"
                   </span>
                   ,{'\n'}
-                  {'  '}experienceYears:{' '}
-                  <span className="text-cyan-600 dark:text-cyan-400">4</span>,{'\n'}
+                  {'  '}experience:{' '}
+                  <span className="text-cyan-600 dark:text-cyan-400">"4 Years"</span>,{'\n'}
                   {'  '}frontend: [
                   <span className="text-amber-600 dark:text-amber-300">
                     "TypeScript", "React", "Angular", "Next.js"
@@ -180,7 +180,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onDownloadResume }) =>
                 </code>
               </pre>
 
-              <div className="mt-5 grid grid-cols-2 gap-3 border-t border-slate-200 pt-4 dark:border-slate-800">
+              <div className="mt-5 grid grid-cols-1 gap-3 border-t border-slate-200 pt-4 min-[380px]:grid-cols-2 dark:border-slate-800">
                 {PROFILE.coreMetrics.map((metric) => (
                   <div
                     key={metric.label}

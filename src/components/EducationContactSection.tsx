@@ -13,6 +13,9 @@ import {
 import { GithubIcon, LinkedinIcon } from './BrandIcons';
 import { EDUCATION, PROFILE } from '../data/portfolioData';
 
+const INPUT_CLASS =
+  'mt-1.5 w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 outline-none transition-colors focus:border-blue-500 focus:bg-white dark:border-slate-700 dark:bg-slate-900 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-blue-400 dark:focus:bg-slate-900';
+
 export const EducationContactSection: React.FC = () => {
   const [copiedField, setCopiedField] = useState<'email' | 'phone' | null>(null);
   const [formData, setFormData] = useState({
@@ -46,11 +49,11 @@ export const EducationContactSection: React.FC = () => {
   };
 
   return (
-    <section id="education" className="py-16 sm:py-20 print:hidden">
+    <section id="education" className="scroll-mt-20 py-16 sm:py-20 print:hidden">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12">
           {/* Left: Education + Quick Recruiter Contact Cards */}
-          <div className="space-y-6 lg:col-span-5">
+          <div className="min-w-0 space-y-6 lg:col-span-5">
             <div>
               <span className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
                 <GraduationCap className="h-3.5 w-3.5" />
@@ -87,7 +90,7 @@ export const EducationContactSection: React.FC = () => {
             {/* One-Click Copy Contact Card */}
             <div
               id="contact"
-              className="rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-[#0d1628]/90"
+              className="scroll-mt-20 rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-[#0d1628]/90"
             >
               <h3 className="text-base font-bold text-slate-900 dark:text-white">
                 One-Click Recruiter Connect
@@ -182,7 +185,7 @@ export const EducationContactSection: React.FC = () => {
           </div>
 
           {/* Right: Direct Contact Form */}
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <div className="h-full rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm sm:p-8 dark:border-slate-800 dark:bg-[#0d1628]/90">
               <div className="flex items-center justify-between gap-2">
                 <div>
@@ -217,7 +220,7 @@ export const EducationContactSection: React.FC = () => {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder="Recruiter or Hiring Manager"
-                      className="mt-1.5 w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-900 outline-none transition-colors focus:border-blue-500 focus:bg-white dark:border-slate-700 dark:bg-slate-900 dark:text-white dark:focus:border-blue-400"
+                      className={INPUT_CLASS}
                     />
                   </div>
 
@@ -235,7 +238,7 @@ export const EducationContactSection: React.FC = () => {
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       placeholder="name@company.com"
-                      className="mt-1.5 w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-900 outline-none transition-colors focus:border-blue-500 focus:bg-white dark:border-slate-700 dark:bg-slate-900 dark:text-white dark:focus:border-blue-400"
+                      className={INPUT_CLASS}
                     />
                   </div>
                 </div>
@@ -253,7 +256,7 @@ export const EducationContactSection: React.FC = () => {
                     value={formData.company}
                     onChange={(e) => setFormData({ ...formData, company: e.target.value })}
                     placeholder="e.g., Senior Full Stack Engineer"
-                    className="mt-1.5 w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-900 outline-none transition-colors focus:border-blue-500 focus:bg-white dark:border-slate-700 dark:bg-slate-900 dark:text-white dark:focus:border-blue-400"
+                    className={INPUT_CLASS}
                   />
                 </div>
 
@@ -271,7 +274,7 @@ export const EducationContactSection: React.FC = () => {
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     placeholder="Share role details, interview slots, or project inquiries..."
-                    className="mt-1.5 w-full resize-none rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-900 outline-none transition-colors focus:border-blue-500 focus:bg-white dark:border-slate-700 dark:bg-slate-900 dark:text-white dark:focus:border-blue-400"
+                    className={`${INPUT_CLASS} resize-none`}
                   />
                 </div>
 
