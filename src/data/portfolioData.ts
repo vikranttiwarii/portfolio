@@ -11,16 +11,23 @@ export const PROFILE = {
   experienceBadge: '4 Years Experience',
   availabilityBadge: 'Serving Notice Period | LWD: 31 Dec 2026 | Available to Join: 1 Jan 2027',
   location: 'Noida, Uttar Pradesh, India',
+  resumeLocation: 'Noida, UP',
   email: 'vikranttiwari3536@gmail.com',
   phone: '+91-8957118758',
   githubUrl: 'https://github.com/vikranttiwarii',
   githubHandle: 'github.com/vikranttiwarii',
   linkedinUrl: 'https://linkedin.com/in/vikranttiwari3010',
   linkedinHandle: 'linkedin.com/in/vikranttiwari3010',
+  portfolioUrl: 'https://vikranttiwariportfolio.netlify.app',
+  portfolioHandle: 'vikranttiwariportfolio.netlify.app',
+  resumeAvailability:
+    'Serving Notice Period | LWD: 31 December 2026 | Available to Join: 1 January 2027',
   headline:
     'Architecting scalable enterprise web platforms, high-throughput data pipelines, and production AI workflows.',
   summary:
     'Full Stack Developer with 4 years of hands-on experience delivering end-to-end systems across Pharmacovigilance, Enterprise HRMS, and E-commerce domains. Specialized in TypeScript, React, Angular, Node.js/NestJS, AWS cloud infrastructure, Kafka/Redis event-driven architectures, and Generative & Agentic AI (OpenAI, LangChain, RAG pipelines).',
+  resumeSummary:
+    'Full Stack Developer with 4 years of experience architecting and delivering scalable, end-to-end enterprise web applications across Pharmacovigilance, HRMS, and E-commerce domains. Proficient in TypeScript, Angular, React.js, Node.js, and Nest.js, with hands-on expertise in REST/GraphQL APIs, JSON data transformation pipelines, microservices, Redis caching, Kafka messaging, and AWS cloud services.',
   coreMetrics: [
     { label: 'Experience', value: '4 Years' },
     { label: 'Domains Delivered', value: 'Pharma · HRMS · E-Com' },
@@ -548,3 +555,53 @@ export const EDUCATION = {
   period: 'May 2019 – May 2023',
   cgpa: '8.1',
 };
+
+export const RESUME_PROJECTS = [
+  {
+    title: 'Ultra Intake (Ultragenic Pharmacovigilance Platform)',
+    description:
+      'Built ingestion pipelines that extract text from source documents (PDFs), parse them into structured JSON, and map them into standardized formats for adverse event case safety processing.',
+  },
+  {
+    title: 'Time and Attendance Module (HRMS)',
+    description:
+      'Implemented advanced calculation engines handling shift management, attendance capture, penalty logic, regularizations, and sandwich rules.',
+  },
+  {
+    title: 'SUNIRA DESIGN & DDMS',
+    description:
+      'Developed cloud-based file storage and e-commerce architectures featuring secure role-based access, product management, and multi-format document handling.',
+  },
+];
+
+export const RESUME_TECHNICAL_SKILLS = [
+  {
+    label: 'Front-End',
+    items: 'HTML, CSS, JavaScript, TypeScript, Angular, React.js, Redux, Next.js',
+  },
+  {
+    label: 'Back-End',
+    items: 'Node.js, Express.js, Nest.js, Python, GraphQL, RESTful API Design',
+  },
+  {
+    label: 'Database',
+    items: 'MongoDB, MySQL, PostgreSQL',
+  },
+  {
+    label: 'Cloud & DevOps',
+    items: 'AWS (Lambda, S3, EC2, IAM, CodeCommit, CodePipeline), Docker',
+  },
+  {
+    label: 'Messaging & Caching',
+    items: 'Apache Kafka, Redis',
+  },
+  {
+    label: 'Architecture & Practices',
+    items: 'Microservices Architecture, API Security, Performance Optimization',
+  },
+  {
+    label: 'Generative & Agentic AI',
+    items:
+      'LLM Integration (OpenAI / LangChain), Prompt Engineering, RAG (Retrieval-Augmented Generation) Pipelines, Agentic Workflows for Task Automation',
+  },
+];
