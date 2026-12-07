@@ -17,9 +17,49 @@ export const PrintableResume: React.FC = () => {
         <p className="text-sm font-semibold text-slate-900">
           {PROFILE.title} | {PROFILE.experienceBadge}
         </p>
-        <p className="mt-1 text-[11px] text-slate-700">
-          {PROFILE.email} | {PROFILE.phone} | {PROFILE.resumeLocation} | {PROFILE.linkedinHandle} |{' '}
-          {PROFILE.githubHandle} | {PROFILE.portfolioHandle}
+        <p className="mt-1 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[11px] text-slate-700">
+          <a
+            href={`mailto:${PROFILE.email}`}
+            className="text-slate-800 hover:underline"
+          >
+            {PROFILE.email}
+          </a>
+          <span aria-hidden="true">|</span>
+          <a
+            href={`tel:${PROFILE.phone}`}
+            className="text-slate-800 hover:underline"
+          >
+            {PROFILE.phone}
+          </a>
+          <span aria-hidden="true">|</span>
+          <span>{PROFILE.resumeLocation}</span>
+          <span aria-hidden="true">|</span>
+          <a
+            href={PROFILE.linkedinUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="font-medium text-blue-800 underline underline-offset-2"
+          >
+            {PROFILE.linkedinHandle}
+          </a>
+          <span aria-hidden="true">|</span>
+          <a
+            href={PROFILE.githubUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="font-medium text-blue-800 underline underline-offset-2"
+          >
+            {PROFILE.githubHandle}
+          </a>
+          <span aria-hidden="true">|</span>
+          <a
+            href={PROFILE.portfolioUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="font-medium text-blue-800 underline underline-offset-2"
+          >
+            {PROFILE.portfolioHandle}
+          </a>
         </p>
         <p className="mt-1.5 inline-block rounded border border-blue-800 bg-blue-50/50 px-2.5 py-0.5 text-[11px] font-semibold text-blue-900">
           {PROFILE.resumeAvailability}
