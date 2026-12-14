@@ -8,7 +8,7 @@ import type {
 export const PROFILE = {
   name: 'Vikrant Tiwari',
   title: 'Full Stack Developer',
-  experienceBadge: '4 Years Experience',
+  experienceBadge: '4+ Years of Experience',
   availabilityBadge: 'Serving Notice Period | LWD: 31 Dec 2026 | Available to Join: 1 Jan 2027',
   location: 'Noida, Uttar Pradesh, India',
   resumeLocation: 'Noida, UP',
@@ -25,11 +25,11 @@ export const PROFILE = {
   headline:
     'Architecting scalable enterprise web platforms, high-throughput data pipelines, and production AI workflows.',
   summary:
-    'Full Stack Developer with 4 years of hands-on experience delivering end-to-end systems across Pharmacovigilance, Enterprise HRMS, and E-commerce domains. Specialized in TypeScript, React, Angular, Node.js/NestJS, AWS cloud infrastructure, Kafka/Redis event-driven architectures, and Generative & Agentic AI (OpenAI, LangChain, RAG pipelines).',
+    'Full Stack Developer with 4+ years of hands-on experience delivering end-to-end systems across Pharmacovigilance, Enterprise HRMS, and E-commerce domains. Specialized in TypeScript, React, Angular, Node.js/NestJS, AWS cloud infrastructure, Kafka/Redis event-driven architectures, and Generative & Agentic AI (OpenAI, LangChain, RAG pipelines).',
   resumeSummary:
-    'Full Stack Developer with 4 years of experience architecting and delivering scalable, end-to-end enterprise web applications across Pharmacovigilance, HRMS, and E-commerce domains. Proficient in TypeScript, Angular, React.js, Node.js, and Nest.js, with hands-on expertise in REST/GraphQL APIs, JSON data transformation pipelines, microservices, Redis caching, Kafka messaging, and AWS cloud services.',
+    'Full Stack Developer with 4+ years of experience architecting and delivering scalable, end-to-end enterprise web applications across Pharmacovigilance, HRMS, and E-commerce domains. Proficient in TypeScript, Angular, React.js, Node.js, and Nest.js, with hands-on expertise in REST/GraphQL API optimization, production stability, microservices, Redis caching, Kafka messaging, and AWS cloud services.',
   coreMetrics: [
-    { label: 'Experience', value: '4 Years' },
+    { label: 'Experience', value: '4+ Years' },
     { label: 'Domains Delivered', value: 'Pharma · HRMS · E-Com' },
     { label: 'Core Stack', value: 'TS · React · NestJS · AWS' },
     { label: 'Joining Availability', value: '1 Jan 2027' },
@@ -49,8 +49,9 @@ export const EXPERIENCES: ExperienceItem[] = [
     summary:
       'Building mission-critical pharmacovigilance data ingestion and transformation layers for the Ultra Intake platform.',
     highlights: [
-      'Architecting and maintaining reusable TypeScript mapper modules and PDF-to-JSON transformation pipelines to convert unstructured adverse event data into standardized formats for case safety processing, analytics, and regulatory reporting.',
-      'Driving end-to-end development on the "Ultra Intake" Pharmacovigilance platform for Ultragenic, optimizing structured data mapping layers that power downstream UI workflows and health authority submissions.',
+      'Architected reusable TypeScript mapper modules and PDF-to-JSON transformation pipelines to convert unstructured adverse event data into standardized formats for case safety processing and regulatory reporting.',
+      'Drove development on the "Ultra Intake" Pharmacovigilance platform for Ultragenic, optimizing structured data mapping layers that power downstream UI workflows and health authority submissions.',
+      'Resolved critical production issues and eliminated Node.js memory leaks in high-volume data ingestion workflows, ensuring system stability and uninterrupted submissions.',
     ],
     techStack: [
       'TypeScript',
@@ -72,9 +73,10 @@ export const EXPERIENCES: ExperienceItem[] = [
     summary:
       'Spearheaded core full-stack modules for an enterprise HRMS platform covering the employee lifecycle from onboarding to offboarding.',
     highlights: [
-      'Spearheaded frontend and backend development for the core Time and Attendance module of an enterprise HRMS platform handling the complete employee lifecycle from onboarding to offboarding.',
+      'Spearheaded frontend and backend development for the core Time and Attendance module of an enterprise HRMS platform handling the employee lifecycle from onboarding to offboarding.',
       'Delivered complex calculation workflows including configurable attendance policies, auto-shift assignment, punch rounding, overtime rules, and payroll compliance.',
-      'Collaborated in a 13-member cross-functional agile team to resolve critical technical defects, fix cross-browser compatibility bugs, and streamline engineering documentation.',
+      'Optimized backend REST APIs and database queries for high-volume attendance and payroll calculations, reducing response latency and improving throughput.',
+      'Collaborated in a 13-member cross-functional team to resolve critical production defects, fix cross-browser bugs, and streamline engineering documentation.',
     ],
     techStack: [
       'Angular',
@@ -98,7 +100,8 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Delivered full-stack client applications featuring role-based access control, multi-format document storage, and responsive commerce portals.',
     highlights: [
       'Developed two major client applications—SUNIRA DESIGN (E-commerce) and DDMS (Digital Document Management System)—using Angular, Node.js, Express.js, and MongoDB.',
-      'Designed responsive user and admin portals for e-commerce workflows, secure file management systems supporting multiple document formats, and optimized backend REST APIs.',
+      'Designed responsive user and admin portals for e-commerce workflows, secure file management systems supporting multiple document formats, and optimized REST APIs.',
+      'Implemented API security enhancements including role-based access control (RBAC), JWT authentication, and request validation to safeguard sensitive enterprise documents.',
     ],
     techStack: [
       'Angular',
@@ -106,7 +109,7 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Express.js',
       'MongoDB',
       'TypeScript',
-      'RBAC',
+      'JWT / RBAC',
       'AWS S3',
     ],
   },

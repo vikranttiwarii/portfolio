@@ -153,7 +153,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onDownloadResume }) =>
                   </span>
                   ,{'\n'}
                   {'  '}experience:{' '}
-                  <span className="text-cyan-600 dark:text-cyan-400">"4 Years"</span>,{'\n'}
+                  <span className="text-cyan-600 dark:text-cyan-400">"4+ Years"</span>,{'\n'}
                   {'  '}frontend: [
                   <span className="text-amber-600 dark:text-amber-300">
                     "TypeScript", "React", "Angular", "Next.js"
