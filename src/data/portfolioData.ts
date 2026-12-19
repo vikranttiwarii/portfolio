@@ -49,7 +49,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     summary:
       'Building mission-critical pharmacovigilance data ingestion and transformation layers for the Ultra Intake platform.',
     highlights: [
-      'Architected reusable TypeScript mapper modules and PDF-to-JSON transformation pipelines to convert unstructured adverse event data into standardized formats for case safety processing and regulatory reporting.',
+      'Architected and maintained full-stack pharmacovigilance data ingestion pipelines converting unstructured PDFs into standardized JSON formats for regulatory compliance.',
       'Drove development on the "Ultra Intake" Pharmacovigilance platform for Ultragenic, optimizing structured data mapping layers that power downstream UI workflows and health authority submissions.',
       'Resolved critical production issues and eliminated Node.js memory leaks in high-volume data ingestion workflows, ensuring system stability and uninterrupted submissions.',
     ],
@@ -91,7 +91,7 @@ export const EXPERIENCES: ExperienceItem[] = [
   },
   {
     id: 'sun-integrated',
-    company: 'Sun Integrated Technologies & Application',
+    company: 'Sun Integrated Technologies and Application',
     role: 'Full Stack Developer',
     period: 'Jan 2023 – Jan 2024',
     location: 'New Delhi',
@@ -99,7 +99,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     summary:
       'Delivered full-stack client applications featuring role-based access control, multi-format document storage, and responsive commerce portals.',
     highlights: [
-      'Developed two major client applications—SUNIRA DESIGN (E-commerce) and DDMS (Digital Document Management System)—using Angular, Node.js, Express.js, and MongoDB.',
+      'Worked on two major client applications SUNIRA DESIGN (E-commerce) and DDMS (Digital Document Management System) contributing to core feature delivery, end-to-end workflows, and ongoing enhancements.',
       'Designed responsive user and admin portals for e-commerce workflows, secure file management systems supporting multiple document formats, and optimized REST APIs.',
       'Implemented API security enhancements including role-based access control (RBAC), JWT authentication, and request validation to safeguard sensitive enterprise documents.',
     ],
